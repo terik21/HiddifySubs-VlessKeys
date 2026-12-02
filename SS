@@ -1,8 +1,9 @@
-#announce: Обновлено: 2026-11-30 21:50:49 | [TT] TikTok, [GM] Gemini, [IG] Instagram, [YT] YouTube, [TG] Telegram
+#announce: Обновлено: 2026-12-03 00:35:35 | [TT] TikTok, [GM] Gemini, [IG] Instagram, [YT] YouTube, [TG] Telegram
 #profile-web-page-url: https://github.com/terik21/HiddifySubs-VlessKeys
 #profile-title: SS
 #support-url: https://t.me/freekesha21
 #profile-update-interval: 1
 
 
-ss://2022-blake3-chacha20-poly1305:Cg2Dw4OhdBZhqbeO9ZTA3g%2FGk%2FAvsrYZGhAJeGnQIx4%3D@18.171.166.6:443#t.me%2Ffreekesha21 - 1 %F0%9F%87%A9%F0%9F%87%AA
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp2dWd1VmZhZzJadDVHalZlT0dBcDRB@sg.sth-outline.giize.com:1081#t.me%2Ffreekesha21 - 1 %F0%9F%87%B8%F0%9F%87%AC
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptWFVsQWIya2VrdFBuczBUaGJDUG1B@sg.sth-outline.giize.com:1081#t.me%2Ffreekesha21 - 2 %F0%9F%87%B8%F0%9F%87%AC
